@@ -1,0 +1,38 @@
+canonical_identifier: bkk:krp/KR6i0192/T/v1
+canonical_location: https://kanripo.org/bkk/KR6i0192/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 佛說老母女六英經
+  identifiers:
+    krp: KR6i0192
+    cbeta: T14n0560
+    cbeta_old_id: T14n0560
+    authorityid: CA0001933
+    json_key: T0560
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T14/T14n0560.xml
+    old_id: T14n0560
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6i0192_000-T.yaml, hash: 'sha256:c2c1cdf691a96cfdf406538694ee5e7af35b2774d98caa060c482a14f3a57e01'}
+  - {seq: 1, filename: KR6i0192_001-T.yaml, hash: 'sha256:3d951f504bd6b8932155fefd7de2ba9f34ffa69b9d5ed6e95c12874f2d83e9f4'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6i0192_000-T.markers.yaml, hash: 'sha256:ddac1ebecbbf306d0b7cd20ca506ae67c8dd0ea746f0378f275ca40cffd53aaa'}
+  - {seq: 1, role: markers, filename: assets/KR6i0192_001-T.markers.yaml, hash: 'sha256:91f568152bb86ce775a5b6ffefdfb6d009645dbb8cc3abaede9da50c766ae777'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6i0192_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 375
+  label: 佛說老母女六英經
+  type: juan
+  level: 1
+hash: sha256:ef32f3ab5499b46ec435fbd0a08d54589e41c2173453a913801160969b58295a
