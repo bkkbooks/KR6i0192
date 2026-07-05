@@ -31,9 +31,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6i0192_000.yaml, hash: 'sha256:c2c1cdf691a96cfdf406538694ee5e7af35b2774d98caa060c482a14f3a57e01'}
-  - {seq: 1, filename: KR6i0192_001.yaml, hash: 'sha256:39c8e027524096ed5ff076d2e99fe8ab65b7e8601b38d2a9a46d509cc450400f'}
+  - {seq: 1, filename: KR6i0192_001.yaml, hash: 'sha256:3d951f504bd6b8932155fefd7de2ba9f34ffa69b9d5ed6e95c12874f2d83e9f4'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6i0192_001.markers.yaml, hash: 'sha256:0ef0b753896e0a71bc5a5d44632ea473b44c5032ed2b11f1b5518f07473446c3'}
+  - {seq: 0, role: markers, filename: assets/KR6i0192_000.markers.yaml, hash: 'sha256:21fc0e2f32a37c270e98f8dd66f5d15794d558b0d1ae85bce5cbcd236165edae'}
+  - {seq: 1, role: markers, filename: assets/KR6i0192_001.markers.yaml, hash: 'sha256:1a4c790d1b4c38bed6258cdbaf7718fde9092e743d63af2038bd2b3bb15997e4'}
 table_of_contents:
 - ref:
     seq: 1
@@ -45,7 +46,4 @@ table_of_contents:
   label: 佛說老母女六英經
   type: juan
   level: 1
-hash: sha256:4d4942bb860fbf15b5b897b0ce6b0ab4ffaf28eb710dd978e68de3f64e38bf30
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:816b73fd7c2d47ea805422a6d4299eff9dbf4f5d1ce1afdd836c243557c41530

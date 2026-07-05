@@ -15,7 +15,6 @@ markers:
   - {type: variant, offset: 11, length: 4, content: 佛為世尊, 宮: ''}
   - {type: punctuation, offset: 15, content: ，, id: KR6i0192_T_001-bkkpn1}
   - {type: punctuation, offset: 19, content: ，, id: KR6i0192_T_001-bkkpn2}
-  - {type: substitution, offset: 21, original: 眾, replacement: 衆, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3370}}
   - {type: punctuation, offset: 23, content: ，, id: KR6i0192_T_001-bkkpn3}
   - {type: punctuation, offset: 27, content: 。, id: KR6i0192_T_001-bkkpn4}
   - {type: line-break, offset: 27, content: '', id: KR6i0192_T_001-0912b22, ed: T, 'n': 0912b22}
@@ -65,13 +64,11 @@ markers:
   - {type: punctuation, offset: 127, content: ，, id: KR6i0192_T_001-bkkpn32}
   - {type: punctuation, offset: 131, content: 。, id: KR6i0192_T_001-bkkpn33}
   - {type: variant, offset: 133, length: 1, content: 搥, 宋: 撾, 元: 撾, 明: 撾, 宮: 撾}
-  - {type: substitution, offset: 133, original: 搥, replacement: 捶, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-1050}}
   - {type: punctuation, offset: 135, content: ，, id: KR6i0192_T_001-bkkpn34}
   - {type: punctuation, offset: 139, content: 。, id: KR6i0192_T_001-bkkpn35}
   - {type: line-break, offset: 140, content: '', id: KR6i0192_T_001-0912b29, ed: T, 'n': 0912b29}
   - {type: punctuation, offset: 143, content: ，, id: KR6i0192_T_001-bkkpn36}
   - {type: variant, offset: 146, length: 1, content: 搥, 宋: 椎, 元: 椎, 明: 椎, 宮: 椎}
-  - {type: substitution, offset: 146, original: 搥, replacement: 捶, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-1050}}
   - {type: punctuation, offset: 147, content: 。, id: KR6i0192_T_001-bkkpn37}
   - {type: punctuation, offset: 151, content: ，, id: KR6i0192_T_001-bkkpn38}
   - {type: punctuation, offset: 155, content: 。, id: KR6i0192_T_001-bkkpn39}
@@ -109,7 +106,6 @@ markers:
   - {type: xml-element, offset: 219, content: '', id: pT14p0912c0416, name: p, role: open, attrs: {'xml:id': pT14p0912c0416, 'cb:place': inline}}
   - {type: line-break, offset: 220, content: '', id: KR6i0192_T_001-0912c05, ed: T, 'n': 0912c05}
   - {type: variant, offset: 221, length: 1, content: 啟, 宋: 披, 元: 披, 明: 披, 宮: 披}
-  - {type: substitution, offset: 221, original: 啟, replacement: 啓, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0402}}
   - {type: punctuation, offset: 223, content: ：, id: KR6i0192_T_001-bkkpn57}
   - {type: punctuation, offset: 223, content: 「, id: KR6i0192_T_001-bkkpn58}
   - {type: punctuation, offset: 227, content: ？, id: KR6i0192_T_001-bkkpn59}
@@ -143,7 +139,6 @@ markers:
   - {type: punctuation, offset: 292, content: 。, id: KR6i0192_T_001-bkkpn74}
   - {type: punctuation, offset: 296, content: ，, id: KR6i0192_T_001-bkkpn75}
   - {type: punctuation, offset: 300, content: ，, id: KR6i0192_T_001-bkkpn76}
-  - {type: substitution, offset: 300, original: 眾, replacement: 衆, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3370}}
   - {type: punctuation, offset: 304, content: ，, id: KR6i0192_T_001-bkkpn77}
   - {type: line-break, offset: 307, content: '', id: KR6i0192_T_001-0912c11, ed: T, 'n': 0912c11}
   - {type: variant, offset: 307, length: 1, content: 前, 宋: 道, 元: 道, 明: 道}
@@ -178,4 +173,4 @@ markers:
   - {type: xml-element, offset: 375, content: '', id: pT14p0912c1306_end, name: p, role: close, attrs: {'xml:id': pT14p0912c1306, 'cb:place': inline}}
   - {type: line-break, offset: 375, content: '', id: KR6i0192_T_001-0912c16, ed: T, 'n': 0912c16}
   back: []
-hash: sha256:0ef0b753896e0a71bc5a5d44632ea473b44c5032ed2b11f1b5518f07473446c3
+hash: sha256:1a4c790d1b4c38bed6258cdbaf7718fde9092e743d63af2038bd2b3bb15997e4
